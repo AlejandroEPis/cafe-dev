@@ -39,7 +39,7 @@ index.html
 
 css/
 
-  styles.css
+    styles.css
   
 Dockerfile
 
@@ -60,6 +60,7 @@ docker run -p 8080:80 cafe-dev
 
 Luego abrir en el navegador:
 
+
 http://localhost:8080
 
 
@@ -71,18 +72,22 @@ Ctrl + C
 
 Repositorio en GitHub
 
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/966dfa06-1bc3-40fd-bbdc-fe907c7b3172" />
 
 
 Construcción de la imagen Docker
 
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/ba42ff4d-081f-4367-ad6b-fe81d8d2ae16" />
 
 
 Contenedor ejecutándose
 
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/f8b42854-5f32-4fee-9067-7020acbdbd22" />
 
 
 Página funcionando
 
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/793be868-b9c7-4422-bee1-39a18274c8d8" />
 
 
 Autor
