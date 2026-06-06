@@ -30,15 +30,21 @@ Instalación
 Clonar el repositorio:
 
 git clone https://github.com/AlejandroEPis/cafe-dev.git
+
 cd cafe-dev
 
 Estructura del proyecto
 
 index.html
+
 css/
+
   styles.css
+  
 Dockerfile
+
 README.md
+
 
 Construcción de la imagen Docker
 
