@@ -87,7 +87,10 @@ Contenedor ejecutándose
 
 Página funcionando
 
-<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/793be868-b9c7-4422-bee1-39a18274c8d8" />
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/5bc573aa-ced1-459f-a3a7-69ccc3d3fa46" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/1c4df376-3417-4d0e-9793-f7aa32844399" />
+
 
 
 Autor
